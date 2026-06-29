@@ -40,15 +40,15 @@ export const metadata: Metadata = {
     'Renas Talabani coach',
     'KRI developer',
   ],
-  authors: [{ name: 'Renas D. Talabani', url: 'https://www.renastalabani.com' }],
+  authors: [{ name: 'Renas D. Talabani', url: 'https://renastalabani-portfolio-l2vd-1ov79leyh-renastalabanis-projects.vercel.app' }],
   creator: 'Renas D. Talabani',
-  metadataBase: new URL('https://www.renastalabani.com'),
+  metadataBase: new URL('https://renastalabani-portfolio-l2vd-1ov79leyh-renastalabanis-projects.vercel.app'),
   alternates: {
-    canonical: 'https://www.renastalabani.com',
+    canonical: 'https://renastalabani-portfolio-l2vd-1ov79leyh-renastalabanis-projects.vercel.app',
     languages: {
-      'en': 'https://www.renastalabani.com/en',
-      'ar': 'https://www.renastalabani.com/ar',
-      'ku': 'https://www.renastalabani.com/ku',
+      'en': 'https://renastalabani-portfolio-l2vd-1ov79leyh-renastalabanis-projects.vercel.app/en',
+      'ar': 'https://renastalabani-portfolio-l2vd-1ov79leyh-renastalabanis-projects.vercel.app/ar',
+      'ku': 'https://renastalabani-portfolio-l2vd-1ov79leyh-renastalabanis-projects.vercel.app/ku',
     },
   },
   openGraph: {
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     siteName: 'Renas D. Talabani',
     title: 'Renas D. Talabani — Business Development | GYM Trainer | App Developer | Kurdistan',
     description: 'Founder of K&I Innovation. Business Development Supervisor, Certified GYM Trainer & Physical Education Specialist based in Kurdistan, Iraq.',
-    url: 'https://www.renastalabani.com',
+    url: 'https://renastalabani-portfolio-l2vd-1ov79leyh-renastalabanis-projects.vercel.app',
     locale: 'en_US',
   },
   twitter: {
@@ -74,10 +74,10 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: 'Renas D. Talabani',
-  url: 'https://www.renastalabani.com',
+  url: 'https://renastalabani-portfolio-l2vd-1ov79leyh-renastalabanis-projects.vercel.app',
   email: 'renastalabani@gmail.com',
   telephone: '+9647701571162',
-  image: 'https://www.renastalabani.com/images/avatar.jpg',
+  image: 'https://renastalabani-portfolio-l2vd-1ov79leyh-renastalabanis-projects.vercel.app/images/avatar.jpg',
   jobTitle: 'Business Development Supervisor & Founder',
   worksFor: {
     '@type': 'Organization',
