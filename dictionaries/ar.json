@@ -1,0 +1,110 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "about": "عن",
+    "resume": "السيرة الذاتية",
+    "projects": "المشاريع",
+    "skills": "المهارات",
+    "achievements": "الإنجازات",
+    "services": "الخدمات",
+    "blog": "المدونة",
+    "contact": "التواصل",
+    "admin": "الإدارة"
+  },
+  "hero": {
+    "greeting": "مرحباً، أنا",
+    "cta_hire": "وظفني",
+    "cta_projects": "عرض المشاريع",
+    "cta_cv": "تحميل السيرة الذاتية",
+    "available": "متاح للعمل"
+  },
+  "about": {
+    "title": "عني",
+    "subtitle": "تعرف على خلفيتي ومسيرتي المهنية",
+    "bio_title": "قصتي",
+    "skills_title": "نظرة عامة على المهارات",
+    "journey_title": "المسيرة المهنية"
+  },
+  "resume": {
+    "title": "السيرة الذاتية",
+    "subtitle": "خبرتي المهنية ومؤهلاتي",
+    "experience": "الخبرة",
+    "education": "التعليم",
+    "certificates": "الشهادات",
+    "download": "تحميل السيرة الذاتية",
+    "print": "طباعة",
+    "present": "حتى الآن"
+  },
+  "projects": {
+    "title": "المشاريع",
+    "subtitle": "عرض لأعمالي",
+    "view_all": "عرض الكل",
+    "view_project": "عرض المشروع",
+    "live_demo": "عرض مباشر",
+    "source_code": "الكود المصدري",
+    "technologies": "التقنيات",
+    "filter_all": "الكل"
+  },
+  "skills": {
+    "title": "المهارات",
+    "subtitle": "التقنيات والأدوات التي أعمل بها",
+    "frontend": "الواجهة الأمامية",
+    "backend": "الخادم",
+    "database": "قواعد البيانات",
+    "tools": "الأدوات",
+    "business": "الأعمال"
+  },
+  "achievements": {
+    "title": "الإنجازات",
+    "subtitle": "المراحل والجوائز والشهادات",
+    "years": "سنوات الخبرة",
+    "projects": "المشاريع المنجزة",
+    "clients": "عملاء سعداء",
+    "technologies": "التقنيات المتقنة"
+  },
+  "services": {
+    "title": "الخدمات",
+    "subtitle": "ما يمكنني فعله لك",
+    "get_quote": "احصل على عرض سعر",
+    "learn_more": "اعرف المزيد"
+  },
+  "blog": {
+    "title": "المدونة",
+    "subtitle": "أفكار ودروس وتحليلات",
+    "read_more": "اقرأ المزيد",
+    "read_time": "دقيقة قراءة",
+    "search": "ابحث في المقالات...",
+    "no_posts": "لا توجد مقالات"
+  },
+  "contact": {
+    "title": "التواصل",
+    "subtitle": "دعنا نعمل معاً",
+    "name": "اسمك",
+    "email": "بريدك الإلكتروني",
+    "subject": "الموضوع",
+    "message": "رسالتك",
+    "send": "إرسال الرسالة",
+    "sending": "جارٍ الإرسال...",
+    "success": "تم إرسال الرسالة بنجاح!",
+    "error": "فشل إرسال الرسالة. يرجى المحاولة مرة أخرى.",
+    "whatsapp": "تحدث على واتساب",
+    "email_label": "البريد الإلكتروني",
+    "phone": "الهاتف",
+    "location": "الموقع"
+  },
+  "footer": {
+    "rights": "جميع الحقوق محفوظة.",
+    "built_with": "مبني بـ Next.js"
+  },
+  "common": {
+    "loading": "جارٍ التحميل...",
+    "error": "حدث خطأ ما",
+    "back": "رجوع",
+    "see_all": "عرض الكل",
+    "featured": "مميز",
+    "new": "جديد",
+    "dark_mode": "الوضع الداكن",
+    "light_mode": "الوضع الفاتح",
+    "language": "اللغة"
+  }
+}

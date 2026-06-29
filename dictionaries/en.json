@@ -1,0 +1,110 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "resume": "Resume",
+    "projects": "Projects",
+    "skills": "Skills",
+    "achievements": "Achievements",
+    "services": "Services",
+    "blog": "Blog",
+    "contact": "Contact",
+    "admin": "Admin"
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "cta_hire": "Hire Me",
+    "cta_projects": "View Projects",
+    "cta_cv": "Download CV",
+    "available": "Available for work"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "Learn more about my background and journey",
+    "bio_title": "My Story",
+    "skills_title": "Skills Overview",
+    "journey_title": "Professional Journey"
+  },
+  "resume": {
+    "title": "Resume",
+    "subtitle": "My professional experience and qualifications",
+    "experience": "Experience",
+    "education": "Education",
+    "certificates": "Certificates",
+    "download": "Download CV",
+    "print": "Print",
+    "present": "Present"
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "A showcase of my work",
+    "view_all": "View All",
+    "view_project": "View Project",
+    "live_demo": "Live Demo",
+    "source_code": "Source Code",
+    "technologies": "Technologies",
+    "filter_all": "All"
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "Technologies and tools I work with",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "database": "Database",
+    "tools": "Tools & DevOps",
+    "business": "Business"
+  },
+  "achievements": {
+    "title": "Achievements",
+    "subtitle": "Milestones, awards, and certifications",
+    "years": "Years of Experience",
+    "projects": "Projects Completed",
+    "clients": "Happy Clients",
+    "technologies": "Technologies Mastered"
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "What I can do for you",
+    "get_quote": "Get a Quote",
+    "learn_more": "Learn More"
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Thoughts, tutorials, and insights",
+    "read_more": "Read More",
+    "read_time": "min read",
+    "search": "Search articles...",
+    "no_posts": "No posts found"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Let's work together",
+    "name": "Your Name",
+    "email": "Your Email",
+    "subject": "Subject",
+    "message": "Your Message",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent successfully!",
+    "error": "Failed to send message. Please try again.",
+    "whatsapp": "Chat on WhatsApp",
+    "email_label": "Email",
+    "phone": "Phone",
+    "location": "Location"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "built_with": "Built with Next.js"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "back": "Back",
+    "see_all": "See All",
+    "featured": "Featured",
+    "new": "New",
+    "dark_mode": "Dark mode",
+    "light_mode": "Light mode",
+    "language": "Language"
+  }
+}
